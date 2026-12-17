@@ -26,7 +26,8 @@ If that order would cost more than $100, skip the trade.
 | File | Use |
 |---|---|
 | `SERIES.md` | Full Day 1–10 strategies, checklists, examples |
-| `CONTENT_HOOKS.md` | Shorts / Reels hooks + pinned comments for each day |
+| `ONE_MINUTE_SERIES.md` | **60-second Shorts:** ~150-word VO + 4×15s scenes per day |
+| `CONTENT_HOOKS.md` | Quick hook / pin table (details live in the one-minute scripts) |
 
 ## How to run the 10 days
 

@@ -2,6 +2,8 @@
 
 Education only. Not financial advice. Risk of loss. Stick to the hard rules in `README.md`. Prefer liquid large-caps or ETFs (examples: SPY, QQQ, AAPL, MSFT, NVDA when liquid) so $2 stops are realistic.
 
+**Viewer videos:** each day has a matching **60-second Short** (voiceover + 4 scenes) in `ONE_MINUTE_SERIES.md`.
+
 ---
 
 ## Day 1 — The Plan Is the Strategy
